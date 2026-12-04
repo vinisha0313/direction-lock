@@ -17,12 +17,25 @@
         <h2>DIRECTION LOCK</h2>
 
         <div class="game-info">
-            <p>Score: <span id="score">0</span></p>
-            <p>Level: <span id="level">1</span></p>
-        </div>
+    <p>Score: <span id="score">0</span></p>
+    <p>Level: <span id="level">1</span></p>
+    <p>High Score: <span id="high-score">0</span></p>
+</div>
+        <p id="direction-display">Press START to begin!</p>
+        <p id="timer">Time: 30</p>
+        <p id="final-score"></p>
 
         <canvas id="game-canvas" width="600" height="400"></canvas>
 
+<div class="mobile-controls">
+    <button data-direction="UP">▲</button>
+
+    <div class="horizontal-controls">
+        <button data-direction="LEFT">◀</button>
+        <button data-direction="DOWN">▼</button>
+        <button data-direction="RIGHT">▶</button>
+    </div>
+</div>
         <button id="start-button">START GAME</button>
     </div>
 </section>
