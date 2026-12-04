@@ -4,9 +4,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Direction Lock - A 2D arcade game">
     <title>Direction Lock</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body><h1>Direction Lock</h1>
-<p>A challenging 2D arcade game.</p>
+<body><main class="game-container">
+    <header class="game-header">
+        <h1>DIRECTION LOCK</h1>
+        <p>Stay focused. Follow the direction.</p>
+    </header>
+
+   <section class="game-area">
+    <div class="game-screen">
+        <h2>DIRECTION LOCK</h2>
+
+        <div class="game-info">
+            <p>Score: <span id="score">0</span></p>
+            <p>Level: <span id="level">1</span></p>
+        </div>
+
+        <canvas id="game-canvas" width="600" height="400"></canvas>
+
+        <button id="start-button">START GAME</button>
+    </div>
+</section>
+
+    <footer class="game-footer">
+        <p>Direction Lock | 2D Arcade Game</p>
+    </footer>
+</main>
+
+<script src="script.js"></script>
 
 </body>
 </html>
